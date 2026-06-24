@@ -1,0 +1,38 @@
+GET http://localhost:8081/bff/messages
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJVc2VyIiwiaWF0IjoxNzc5OTExMTk5LCJleHAiOjE3Nzk5MTQ3OTl9.pCh9BYatUGGfWj_xZl06an0l3YT_YNdkXu-TG3Zrk28
+
+### LOGIN
+POST http://localhost:8081/bff/login
+Content-Type: application/json
+
+{
+  "username": "Emma"
+}
+
+###
+
+### CREATE USER
+POST http://localhost:8081/bff/users
+Content-Type: application/json
+
+{
+  "name": "Emma",
+  "email": "emma@test.se"
+}
+
+###
+
+### SEND MESSAGE
+POST http://localhost:8081/bff/messages
+Content-Type: application/json
+
+{
+  "sender": "Emma",
+  "content": "Hej från BFF"
+}
+
+###
+
+### GET MESSAGES
+GET http://localhost:8081/bff/messages
+Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJFbW1hIiwiaWF0IjoxNzgwNTcyMTQ0LCJleHAiOjE3ODA1NzU3NDR9.YAOv3M5mhjzFWc7lEXiVAfdrRhlUauftbDrwwrS_hz4

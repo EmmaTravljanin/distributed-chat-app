@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.chatapp.userservice.grpc";
+option java_outer_classname = "UserProto";
+
+service UserService {
+
+  rpc GetUser (UserRequest) returns (UserResponse);
+}
+
+message UserRequest {
+
+  string username = 1;
+}
+
+message UserResponse {
+
+  string username = 1;
+
+  string email = 2;
+}

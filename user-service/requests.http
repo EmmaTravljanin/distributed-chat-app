@@ -1,0 +1,39 @@
+### CREATE USER
+POST http://localhost:8083/users
+Content-Type: application/json
+
+{
+  "name": "User",
+  "email": "User@test.com"
+}
+
+###
+
+### LOGIN
+POST http://localhost:8080/login
+Content-Type: application/json
+
+{
+  "username": "User"
+}
+
+###
+
+### GET USERS
+GET http://localhost:8083/users
+
+###
+
+### CREATE MESSAGE
+POST http://localhost:8082/messages
+Content-Type: application/json
+
+{
+  "sender": "User",
+  "content": "Hello from message service"
+}
+
+###
+
+### GET MESSAGES
+GET http://localhost:8082/messages
